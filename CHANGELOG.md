@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Adopt Sustainable Commercial License 1.0 for new VS Code packages and include the complete license in the VSIX.
+
 ## 0.8.0
 
 - Select Pannonico LSP 0.8.0.
