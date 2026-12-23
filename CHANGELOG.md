@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Build the extension with Vite 8.4.5 and run Extension Host tests with
+  `@vscode/test-electron` 4.0.0. The minimum VS Code version remains 1.144.0.
 - Adopt Sustainable Commercial License 1.0 for new VS Code packages and include the complete license in the VSIX.
 
 ## 0.8.0
